@@ -1,16 +1,56 @@
-# React + Vite
+# Locadora Newton Loc
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido para a disciplina de Programação Web no Centro Universitário Newton Paiva utilizando React.
 
-Currently, two official plugins are available:
+## Descrição
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A aplicação simula uma locadora de filmes, permitindo visualizar um catálogo de filmes, acessar notícias sobre cinema, gerenciar filmes em uma área administrativa e adicionar filmes a um carrinho.
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Listagem de filmes
+* Exibição de notícias
+* Cadastro de novos filmes (Create)
+* Listagem de filmes (Read)
+* Edição de filmes (Update)
+* Remoção de filmes (Delete)
+* Carrinho de filmes
+* Navegação entre páginas utilizando React Router
 
-## Expanding the ESLint configuration
+## Tecnologias Utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* JavaScript
+* Vite
+* React Router DOM
+* CSS
+
+## Como Executar o Projeto
+
+1. Clone o repositório:
+
+```bash
+git clone URL_DO_REPOSITORIO
+```
+
+2. Instale as dependências:
+
+```bash
+npm install
+```
+
+3. Execute o projeto:
+
+```bash
+npm run dev
+```
+
+4. Acesse:
+
+```text
+http://localhost:5173
+```
+
+## Autor
+
+Vinícius
