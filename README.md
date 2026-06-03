@@ -32,28 +32,20 @@ Ou seguir o passo a passo:
 
 1. Clonar o repositório:
 
-```bash
-git clone URL_DO_REPOSITORIO
-```
+* git clone site-newton-loc-react
 
 2. Instalar as dependências:
 
-```bash
-npm install
-```
+* npm install
 
 3. Executar o projeto:
 
-```bash
-npm run dev
-```
+* npm run dev
 
-4. Acessar via local host:
+5. Acessar via local host:
 
-```text
-http://localhost:5173
-```
+* http://localhost:5173
 
 ## Autor
 
-Vinícius
+Vinícius Cabral
